@@ -1,0 +1,92 @@
+#soccer-pitch {
+    width: 700px; /* Game area size */
+    height: 600px;
+    border: 1px solid grey;
+    background-color: white;
+    position: relative; /* Important for absolute positioning */
+    overflow: hidden; /* Keep squares inside */
+}
+
+
+
+  #player {
+    width: 50px;
+    height: 50px;
+    background-image: url('MBAPPE.jpg');
+    background-size: cover; /* Fills the soccer-pitch while maintaining aspect ratio */
+    background-position: center; /* Centers the image */
+    border: 1px solid grey;
+    background-color: white;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+  }
+
+
+
+  #ball {
+    width: 15px;
+    height: 15px;
+    border: 1px solid grey;
+    border-radius: 50%;
+    background-image: url('ball.webp');
+    background-size: cover; /* Fills the soccer-pitch while maintaining aspect ratio */
+    background-position: center; /* Centers the image */
+    border: 1px solid grey;
+    background-color: white;
+    position: absolute;
+    background-color: white;
+    position: absolute;
+
+  }
+
+
+
+
+
+  #goalie {
+    width: 50px;
+    height: 50px;
+    background-image: url('thegoatsll.webp');
+    background-size: cover; /* Fills the soccer-pitch while maintaining aspect ratio */
+    background-position: center; /* Centers the image */
+    border: 1px solid grey;
+    background-color: white;
+    position: absolute;
+    top: 10px;
+    left: 210px;
+  }
+
+
+
+  #pali {
+    width: 250px;
+    height: 20px;
+    background-image: url('pali.jpg');
+    background-size: cover; /* Fills the soccer-pitch while maintaining aspect ratio */
+    background-position: center; /* Centers the image */
+    border: 1px solid grey;
+    background-color: white;
+    position: absolute;
+    top: 0px;
+    left: 220px;
+  }
+
+
+
+
+
+    #proximity {
+        margin-top: 30px;
+        font-size: 18px;
+        font-family: sans-serif;
+    }
+
+
+
+
+    #playerspeeddisplay {
+        margin-top: 30px;
+        font-size: 18px;
+        font-family: sans-serif;
+    }
